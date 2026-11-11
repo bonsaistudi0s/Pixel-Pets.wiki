@@ -1,4 +1,4 @@
-PixelPet Data Formatting
+# PixelPet Data Formatting
 
 [[PixelPetData]]
 * [[SpawnData]]
