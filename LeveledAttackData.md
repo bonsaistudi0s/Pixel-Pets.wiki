@@ -92,8 +92,8 @@ If you prefer to write the description yourself, you can use this to override th
 - **Default:** Empty list
 - **Description:** StatusEffects to try to apply on hit
 
-<details>
-    <summary> Detailed Example: </summary>
+
+## Detailed Example
 
 This attack starts as a 0 damage melee at level 1, with a 50% chance to inflict poison-2 for 5 seconds. </br>
 At level 3, it becomes an arced ranged attack for 1 damage, and inflicts glowing on hit. </br>
@@ -127,5 +127,3 @@ At level 5, it shoots vanilla snowballs every 4 ticks, and at higher range.
     }
 }
 ```
-
-</details>
