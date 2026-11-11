@@ -6,16 +6,18 @@
   * [[GenericIntRange]]
   * [[PetDependencyData]]
 * [[LeveledAttackData]]
-  * [[StatusEffectApplication]]
-  * [[ParticleData]]
+  * [PixelPetAttackData](LeveledAttackData#PixelPetAttackData)
+    * [[StatusEffectApplication]]
+    * [[ParticleData]]
 * [[ProjectileRenderData]]
   * [[ParticleData]]
 * [[LeveledBuffData]]
-  * [[BuffTarget]]
-  * [[EntityCondition]]
-  * [[StatusEffectApplication]]
-  * [[AttributeModifierApplication]]
-  * [[ParticleData]]
+  * [BuffData](LeveledBuffData#BuffData)
+    * [[BuffTarget]]
+    * [[EntityCondition]]
+    * [[StatusEffectApplication]]
+    * [[AttributeModifierApplication]]
+    * [[ParticleData]]
 
 ## Examples
 TODO
