@@ -88,7 +88,7 @@ If you prefer to write the description yourself, you can use this to override th
 
 ### `status_effects`
 - **Required:** No
-- **Type:** List of `StatusEffectApplication`
+- **Type:** List of [[StatusEffectApplication|StatusEffectApplication]]
 - **Default:** Empty list
 - **Description:** StatusEffects to try to apply on hit
 
