@@ -133,3 +133,30 @@ PixelPets is data driven, meaning new pets can very easily be added just be prov
 - **Type:** `ProjectileRenderData`
 - **Default:** `Snowball`
 - **Description:** Defines how projectiles shot from this pet should look.
+
+---
+
+## `spawn_data`
+- **Required:** No
+- **Type:** `SpawnData`
+- **Default:** Spawn anywhere, anyhow
+- **Description:** Defines conditions required for a pet to spawn.
+
+---
+
+## `attack`
+- **Required:** No
+- **Type:** `LeveledAttackData`
+- **Default:** No attacks
+- **Description:** Defines how the pet attacks, and how their attacks change as they level
+  - Pets can be melee or ranged focused, but if you want to change that between levels then be aware that pets can only switch from melee to ranged
+  - Likewise, a pet with attacks cannot lose them at higher levels
+  - The visuals of the projectile are defined above by `projectile_render`
+
+---
+
+## `buff`
+- **Required:** No
+- **Type:** `LeveledBuffData`
+- **Default:** No buffs
+- **Description:** Defines how the pet buff, and how their buffs change as they level
