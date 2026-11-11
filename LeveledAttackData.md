@@ -92,6 +92,14 @@ If you prefer to write the description yourself, you can use this to override th
 - **Default:** Empty list
 - **Description:** StatusEffects to try to apply on hit
 
+---
+
+### `particles`
+- **Required:** No
+- **Type:** [[ParticleData]]
+- **Default:** None
+- **Description:** Particles to spawn on the target when landing an attack
+    - Leave blank if you don't want any particles
 
 ## Detailed Example
 
