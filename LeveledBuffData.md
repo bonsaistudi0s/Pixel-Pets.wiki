@@ -206,7 +206,7 @@ For example:
 
 ### `particles`
 - **Required:** No
-- **Type:** `ParticleData`
+- **Type:** [[ParticleData]]
 - **Default:** None
 - **Description:** Particles to spawn on the target when the buff is applied.
     - Leave blank if you don't want any particles
