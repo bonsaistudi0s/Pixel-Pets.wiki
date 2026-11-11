@@ -154,7 +154,7 @@ For example:
 
 </details>
 
-## Format
+## BuffData Format
 
 ### `id`
 - **Required:** Yes
