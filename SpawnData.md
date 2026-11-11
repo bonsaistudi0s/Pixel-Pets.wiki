@@ -26,7 +26,7 @@
 
 ### `weather`
 - **Required:** No
-- **Type:** `WeatherSpawnCheck`
+- **Type:** [[WeatherSpawnCheck]]
 - **Default:** Every weather
 - **Description:** Defines weather conditions the pet can spawn in.
 
