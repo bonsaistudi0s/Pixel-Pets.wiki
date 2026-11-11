@@ -34,7 +34,7 @@
 
 ### `time`
 - **Required:** No
-- **Type:** `GenericIntRange`
+- **Type:** [[GenericIntRange]]
 - **Default:** Every time
 - **Description:** Defines an interval of time the pet can spawn in.
   - Values are in [Minecraft's 24000tick day cycle](https://minecraft.wiki/w/Daylight_cycle#24-hour_Minecraft_day)
@@ -64,7 +64,7 @@
 
 ### `moon_phase`
 - **Required:** No
-- **Type:** `GenericIntRange`
+- **Type:** [[GenericIntRange]]
 - **Default:** Every moon phase
 - **Description:** Defines an interval of moon-phases the pet can spawn in.
     - Values are in [Minecraft's 8 moon phases](https://minecraft.wiki/w/Moon#Phases)
@@ -95,7 +95,7 @@
 
 ### `light_level`
 - **Required:** No
-- **Type:** `GenericIntRange`
+- **Type:** [[GenericIntRange]]
 - **Default:** Every light-level
 - **Description:** Defines an interval of light-levels the pet can spawn in.
     - Values are 0-15
@@ -104,7 +104,7 @@
 
 ### `height`
 - **Required:** No
-- **Type:** `GenericIntRange`
+- **Type:** [[GenericIntRange]]
 - **Default:** Every height
 - **Description:** Defines an interval of height the pet can spawn in.
     - Make sure the interval makes sense for the dimension/biomes/structures you're expecting
