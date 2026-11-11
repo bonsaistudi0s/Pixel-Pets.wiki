@@ -32,7 +32,7 @@ For example, if we have an attack that only changes by dealing more damage each 
 All the other data about the attack stays the same as it was defined in level 1, and the damage gets updated each level. </br>
 **Note:** changing elements of the status effects list will require re-defining the list for each change.
 
-## Format
+## PixelPetAttackData Format
 
 ### `damage`
 - **Required:** No
