@@ -14,6 +14,14 @@
 
 ---
 
+### `trail`
+- **Required:** No
+- **Type:** [[ParticleData]]
+- **Default:** None
+- **Description:** Trail of particles, `count` is treated as ticks between each particle spawn
+
+---
+
 ### `type`
 - **Required:** Yes
 - **Type:** `String`
