@@ -114,6 +114,6 @@
 
 ### `prerequisite_pets`
 - **Required:** No
-- **Type:** `PetDependencyData`
+- **Type:** [[PetDependencyData]]
 - **Default:** No need to catch any pets before this one
 - **Description:** Defines pets that have to be caught before this one.
