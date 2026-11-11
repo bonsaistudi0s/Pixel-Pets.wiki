@@ -174,7 +174,7 @@ For example:
 
 ### `targets`
 - **Required:** No
-- **Type:** `BuffTarget`
+- **Type:** [[BuffTarget]]
 - **Default:** Only target the casting pet
 - **Description:** Who the buff should try to apply to.
 
@@ -182,7 +182,7 @@ For example:
 
 ### `conditions`
 - **Required:** No
-- **Type:** List of `EntityCondition`
+- **Type:** List of [[EntityCondition]]
 - **Default:** No conditionals
 - **Description:** List of conditions the buff target must meet before the buff can be applied.
 
@@ -190,7 +190,7 @@ For example:
 
 ### `status_effects`
 - **Required:** No
-- **Type:** List of `StatusEffectApplication`
+- **Type:** List of [[StatusEffectApplication]]
 - **Default:** Empty list
 - **Description:** StatusEffects to try to apply.
 
@@ -198,7 +198,7 @@ For example:
 
 ### `attribute_modifiers`
 - **Required:** No
-- **Type:** List of `AttributeModifierApplication`
+- **Type:** List of [[AttributeModifierApplication]]
 - **Default:** Empty list
 - **Description:** AttributeModifiers to try to apply.
 
