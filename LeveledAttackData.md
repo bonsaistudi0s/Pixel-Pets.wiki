@@ -32,8 +32,7 @@ For example, if we have an attack that only changes by dealing more damage each 
 All the other data about the attack stays the same as it was defined in level 1, and the damage gets updated each level. </br>
 **Note:** changing elements of the status effects list will require re-defining the list for each change.
 
-<details>
-  <summary> PixelPetAttackData format: </summary>
+## Format
 
 ### `damage`
 - **Required:** No
@@ -92,43 +91,6 @@ If you prefer to write the description yourself, you can use this to override th
 - **Type:** List of `StatusEffectApplication`
 - **Default:** Empty list
 - **Description:** StatusEffects to try to apply on hit
-
-    <details>
-        <summary> StatusEffectApplication format: </summary>
-    
-    ### `effect`
-    - **Required:** Yes
-    - **Type:** `ResourceLocation` / `Identifier`
-    - **Default:** None
-    - **Description:** Status effect type
-
-    ---
-
-    ### `amplifier`
-    - **Required:** No
-    - **Type:** `int`
-    - **Default:** `0`
-    - **Description:** Effect level to apply
-
-    ---   
-
-    ### `duration`
-    - **Required:** No
-    - **Type:** `int`
-    - **Default:** `40`
-    - **Description:** Effect duration in ticks
-
-    ---   
-
-    ### `chance`
-    - **Required:** No
-    - **Type:** `float`
-    - **Default:** `1.0`
-    - **Description:** Chance to apply on hit (0 to 1)
- 
-    </details>
-
-</details>
 
 <details>
     <summary> Detailed Example: </summary>
