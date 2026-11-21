@@ -149,9 +149,9 @@ If you have an idea for a condition you think would be good to add to the base m
 
 If you're making an addon for PixelPets, you can create your own TargetConditions. This is useful if there are hyper specific conditions you want, or conditions that rely on other mods.
 
-Here is a simple example:
+Here is a simple example. Notice that it is a record, this is to make equality checks easier.
 ```java
-public class InWaterCondition implements TargetCondition {
+public record InWaterCondition() implements TargetCondition {
     
     // This is where you load your custom data if needed
     public static final MapCodec<InWaterCondition> CODEC = MapCodec.unit(new InWaterCondition());
