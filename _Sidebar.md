@@ -14,7 +14,7 @@
 * [[LeveledBuffData]]
   * [BuffData](LeveledBuffData#BuffData)
     * [[BuffTarget]]
-    * [[EntityCondition]]
+    * [[TargetCondition]]
     * [[StatusEffectApplication]]
     * [[AttributeModifierApplication]]
     * [[ParticleData]]
