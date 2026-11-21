@@ -215,7 +215,7 @@ For example:
 
 ### `conditions`
 - **Required:** No
-- **Type:** List of [[EntityCondition]]
+- **Type:** List of [[TargetCondition]]
 - **Default:** No conditionals
 - **Description:** List of conditions the buff target must meet before the buff can be applied.
 
