@@ -191,6 +191,9 @@ For example:
 - **Type:** `String`
 - **Default:** None
 - **Description:** The unique name of this buff.
+  - This ID is displayed in game when generating pet descriptions
+  - You can use a translation key here if you want it to be translatable or contain unique formatting
+  - https://minecraft.wiki/w/Formatting_codes
 
 ---
 
@@ -242,3 +245,41 @@ For example:
     - Leave blank if you don't want any particles
     - Note that the particles will only play if the target isn't affected by the buff already. This is to stop particle spam.
 
+---
+
+## Description Override
+
+PixelPets will try to automatically generate a description of your buffs per level, to show to the player in game.  
+If you would rather use your own descriptions, you can include a translation tag along side the list of buffs for the given level.
+
+### `description_override`
+- **Required:** No
+- **Type:** `String`
+- **Default:** Ignored
+- **Description:** Translation key for a custom level description of the buff data
+  - The data here should be a key in the lang file to accommodate translation
+  - https://minecraft.wiki/w/Formatting_codes
+
+<details>
+    <summary> Description Override Example </summary>
+
+```json
+"buff": {
+    "1":  {
+      "buffs": [
+      {
+        "id":"ExampleBuff",
+        "cooldown": 1000
+        ... rest of the data
+      },
+      {
+        "id":"OtherBuff",
+        "cooldown": 1000
+        ... rest of the data
+      }
+     ],
+     "description_override":"pixelpets.example_pet.buffs.1"
+    }
+}
+```
+</details>
