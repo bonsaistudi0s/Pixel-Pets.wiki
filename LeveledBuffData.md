@@ -5,31 +5,41 @@ Each level accepts a list of possible buffs:
 
 ```json
 "buff": {
-    "1": [
+    "1": {
+      "buffs": [
         BuffData{},
         BuffData{},
         ...
-    ],
-    "2": [
+      ]
+    },
+    "2": {
+      "buffs": [
         BuffData{},
         BuffData{},
         ...
-    ],
-    "3": [
+      ]
+    },
+    "3": {
+      "buffs": [
         BuffData{},
         BuffData{},
         ...
-    ],
-    "4": [
+      ]
+    },
+    "4": {
+      "buffs": [
         BuffData{},
         BuffData{},
         ...
-    ],
-    "5": [
+      ]
+    },
+    "5": {
+      "buffs": [
         BuffData{},
         BuffData{},
         ...
-    ]
+      ]
+    }
 }
 ```
 
@@ -45,7 +55,8 @@ For example, if we have a buff that only changes by decreasing cooldown each lev
 
 ```json
 "buff": {
-    "1": [
+    "1":  {
+      "buffs": [
       {
         "id":"ExampleBuff",
         "cooldown": 1000
@@ -56,31 +67,40 @@ For example, if we have a buff that only changes by decreasing cooldown each lev
         "cooldown": 1000
         ... rest of the data
       }
-    ],
-    "2": [
+    ]
+    },
+    "2": {
+      "buffs": [
       {
         "id":"ExampleBuff",
         "cooldown": 800
       }
-    ], 
-    "3": [
+    ]
+    }, 
+    "3": {
+      "buffs": [
       {
         "id":"ExampleBuff",
         "cooldown": 600
       }
-    ],
-    "4": [
+      ]
+    },
+    "4": {
+      "buffs": [
       {
         "id":"ExampleBuff",
         "cooldown": 400
       }
-    ],
-    "5": [
+     ]
+    },
+    "5": {
+      "buffs": [
       {
         "id":"ExampleBuff",
         "cooldown": 200
       }
-    ]
+     ]
+    }
 }
 ```
 </details>
@@ -94,7 +114,8 @@ For example:
 
 ```json
 "buff": {
-    "1": [
+    "1": {
+      "buffs": [
       {
         "id":"ExampleBuff",
         "status_effects": [
@@ -104,8 +125,10 @@ For example:
           }
         ]
       }
-    ],
-    "2": [
+     ]
+    },
+    "2": {
+      "buffs": [
       {
         "id":"ExampleBuff",
         "status_effects": [
@@ -115,8 +138,10 @@ For example:
           }
         ]
       }
-    ],
-    "3": [
+     ]
+    },
+    "3":{
+      "buffs": [
       {
         "id":"ExampleBuff",
         "status_effects": [
@@ -126,8 +151,10 @@ For example:
           }
         ]
       }
-    ],
-    "4": [
+     ]
+    },
+    "4":{
+      "buffs": [
       {
         "id":"ExampleBuff",
         "status_effects": [
@@ -137,8 +164,10 @@ For example:
           }
         ]
       }
-    ],
-    "5": [
+     ]
+    },
+    "5":{
+      "buffs": [
       {
         "id":"ExampleBuff",
         "status_effects": [
@@ -148,7 +177,8 @@ For example:
           }
         ]
       }
-    ]
+     ]
+    }
 }
 ```
 
